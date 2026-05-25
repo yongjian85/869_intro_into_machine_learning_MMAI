@@ -1,0 +1,9 @@
+{
+  "n_estimators": 961,
+  "max_depth": 30,
+  "min_samples_split": 9,
+  "min_samples_leaf": 1,
+  "max_features": 0.22040942485181853,
+  "max_samples": 0.8880984139214859,
+  "criterion": "entropy"
+}

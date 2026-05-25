@@ -1,0 +1,5 @@
+{
+  "metric": "manhattan",
+  "n_neighbors": 32,
+  "weights": "distance"
+}

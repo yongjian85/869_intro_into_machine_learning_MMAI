@@ -1,0 +1,13 @@
+{
+  "n_estimators": 2421,
+  "learning_rate": 0.009952198606879582,
+  "num_leaves": 70,
+  "max_depth": 3,
+  "min_child_samples": 5,
+  "feature_fraction": 0.8132583411028317,
+  "bagging_fraction": 0.812163164715443,
+  "bagging_freq": 6,
+  "lambda_l1": 0.15802477576534749,
+  "lambda_l2": 0.0069501805462219065,
+  "boosting_type": "gbdt"
+}
